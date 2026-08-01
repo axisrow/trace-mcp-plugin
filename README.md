@@ -44,14 +44,14 @@ trace-mcp индексирует код в граф зависимостей и 
 
 ```
 /plugin marketplace add axisrow/trace-mcp-plugin
-/plugin install trace-mcp-plugin
+/plugin install trace-mcp-plugin@trace-mcp-plugin
 ```
 
 Локально для разработки:
 
 ```
 /plugin marketplace add ~/Projects/trace-mcp-plugin
-/plugin install trace-mcp-plugin
+/plugin install trace-mcp-plugin@trace-mcp-plugin
 ```
 
 ## Лицензия

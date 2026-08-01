@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "trace-mcp-plugin",
+  "description": "Explicit per-project trace-mcp setup with token-savings measurement",
+  "owner": {
+    "name": "axisrow"
+  },
+  "plugins": [
+    {
+      "name": "trace-mcp-plugin",
+      "description": "Explicit per-project trace-mcp installation with an optional built-in benchmark run and a follow-up measurement against real session-log savings a week later.",
+      "category": "development",
+      "source": ".",
+      "homepage": "https://github.com/axisrow/trace-mcp-plugin"
+    }
+  ]
+}
