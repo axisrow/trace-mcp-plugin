@@ -42,16 +42,16 @@ trace-mcp индексирует код в граф зависимостей и 
 
 ## Установка
 
-```
-/plugin marketplace add axisrow/trace-mcp-plugin
-/plugin install trace-mcp-plugin@trace-mcp-plugin
-```
-
-Локально для разработки:
+Плагин публикуется через маркетплейс `etopro-plugins`:
 
 ```
-/plugin marketplace add ~/Projects/trace-mcp-plugin
-/plugin install trace-mcp-plugin@trace-mcp-plugin
+/plugin install trace-mcp@etopro-plugins
+```
+
+Если маркетплейс ещё не подключён:
+
+```
+/plugin marketplace add etopro/plugin-marketplace
 ```
 
 ## Лицензия
