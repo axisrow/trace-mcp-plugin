@@ -1,6 +1,6 @@
 {
   "name": "trace-mcp-plugin",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Automated trace-mcp setup with token-savings measurement",
   "author": {
     "name": "axisrow",
