@@ -1,7 +1,7 @@
 {
   "name": "trace-mcp-plugin",
   "version": "0.1.0",
-  "description": "Explicit per-project trace-mcp setup with token-savings measurement",
+  "description": "Automated trace-mcp setup with token-savings measurement",
   "author": {
     "name": "axisrow",
     "url": "https://github.com/axisrow/trace-mcp-plugin"
