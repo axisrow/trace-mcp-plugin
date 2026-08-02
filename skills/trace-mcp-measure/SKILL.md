@@ -25,12 +25,18 @@ argument-hint: "[путь к проекту, по умолчанию текущ�
 
 ## Шаг 2 — текущий синтетический бенчмарк
 
+Бенчмарк (до ~5 минут) и `analytics savings` из шага 3 не зависят друг от
+друга — запускай их параллельно, одним сообщением с двумя вызовами, и
+собирай сравнение после.
+
 ```bash
 npx trace-mcp benchmark . --format json
 ```
 
-Возьми `totals.reduction_pct`, `totals.reduction_stats.stddev`,
-`index_stats.files`, `index_stats.symbols`.
+Поля — те же, что и при первом замере: см.
+[../trace-mcp-install/references/benchmark-fields.md](../trace-mcp-install/references/benchmark-fields.md).
+Методологические поля (`accuracy.*`) нужны здесь обязательно — на них
+опирается проверка ниже.
 
 Если в baseline и в новом прогоне разные `accuracy.tokenizer_calibrated`
 или заметно разные `accuracy.chars_per_token` — упомяни это пользователю:

@@ -1,7 +1,7 @@
 {
   "name": "trace-mcp-plugin",
-  "version": "0.1.2",
-  "description": "Automated trace-mcp setup with token-savings measurement",
+  "version": "0.1.3",
+  "description": "Automated trace-mcp install and removal with token-savings measurement",
   "author": {
     "name": "axisrow",
     "url": "https://github.com/axisrow/trace-mcp-plugin"
@@ -13,6 +13,8 @@
     "trace-mcp",
     "code-intelligence",
     "token-savings",
-    "mcp"
+    "mcp",
+    "uninstall",
+    "cleanup"
   ]
 }
