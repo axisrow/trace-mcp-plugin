@@ -19,7 +19,7 @@ argument-hint: "[путь к проекту, по умолчанию текущ�
 проекта).
 
 Если файла нет — скажи пользователю прямо, что сохранённого baseline нет,
-предложи скилл `trace-mcp-setup` для первого замера, и НЕ придумывай числа
+предложи скилл `trace-mcp-install` для первого замера, и НЕ придумывай числа
 для сравнения. Можно всё равно показать текущий синтетический бенчмарк и
 реальные savings по отдельности (шаги 2–3), просто без колонки "было".
 
@@ -69,7 +69,7 @@ npx trace-mcp analytics savings --format json
 ## Шаг 5 — обновить baseline
 
 Перезапиши файл памяти `trace-mcp-benchmark-baseline.md` новым снапшотом
-(формат — см. [../trace-mcp-setup/references/memory-format.md](../trace-mcp-setup/references/memory-format.md)),
+(формат — см. [../trace-mcp-install/references/memory-format.md](../trace-mcp-install/references/memory-format.md)),
 с новой датой следующей проверки (сегодня + 7 дней). Обнови строку в
 `MEMORY.md`. Делай это автоматически, без дополнительного вопроса
 пользователю — сам факт запуска этого скилла уже означает согласие на

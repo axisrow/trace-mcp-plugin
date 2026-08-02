@@ -1,6 +1,6 @@
 ---
-name: trace-mcp-setup
-description: "Автоматическая установка trace-mcp (framework-aware code intelligence MCP server) в текущий проект, с опциональным замером экономии токенов. Используется когда пользователь просит подключить trace-mcp к проекту, установить индексацию кода, настроить code intelligence MCP, или спрашивает про 'встроенный бенчмарк' / 'сколько токенов экономит trace-mcp'."
+name: trace-mcp-install
+description: "Автоматическая установка trace-mcp (framework-aware code intelligence MCP server) в текущий проект, с опциональным замером экономии токенов. Используется когда пользователь просит установить или подключить trace-mcp к проекту, настроить индексацию кода и code intelligence MCP, или спрашивает про 'встроенный бенчмарк' / 'сколько токенов экономит trace-mcp'. Обратная операция — скилл trace-mcp-uninstall."
 user-invocable: true
 argument-hint: "[local|global] [min|standard|full] [путь к проекту, по умолчанию текущая директория]"
 ---
